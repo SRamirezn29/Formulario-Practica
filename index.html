@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="contenedor-principal">
+        <section class="tarjeta">
+            <h2>Nuevo empleado</h2>
+            <form id="formulario-empleado">
+
+                <div class="fila-dos-columnas">
+                    <div class="grupo-formulario">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="apellido">Apellido</label>
+                        <input type="text" id="apellido" name="apellido" required>
+                    </div>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="correo">Correo</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+
+                <div class="fila-dos-columnas">
+                    <div class="grupo-formulario">
+                        <label for="puesto">Puesto</label>
+                        <input type="text" id="puesto" name="puesto" required>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="departamento">Departamento</label>
+                        <select name="departamento" id="departamento">
+                            <option value="Tecnología">Tecnología</option>
+                            <option value="Diseño">Diseño</option>
+                            <option value="Recursos Humanos">Recursos Humanos</option>
+                            <option value="Operaciones">Operaciones</option>
+                            <option value="Infraestructura">Infraestructura</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="fila-dos-columnas">
+                    <div class="grupo-formulario">
+                        <label for="tipoEmpleado">Tipo de contrato</label>
+                        <select name="tipoEmpleado" id="tipoEmpleado">
+                            <option value="TIEMPO_COMPLETO">Tiempo completo</option>
+                            <option value="MEDIO_TIEMPO">Medio Tiempo</option>
+                            <option value="CONTRATISTA">Contratista</option>
+                            <option value="PRACTICANTE">Practicante</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="fechaIngreso">Fecha de ingreso</label>
+                        <input type="date" name="fechaIngreso" id="fechaIngreso" required>
+                    </div>
+                </div>
+
+                <div class="fila-dos-columnas">
+                    <div class="grupo-formulario">
+                        <label for="salario">Salario</label>
+                        <input type="number" id="salario" name="salario" min="0" step="0.01" required>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="moneda">Moneda</label>
+                        <select name="moneda" id="moneda">
+                            <option value="HNL">HNL</option>
+                            <option value="USD">USD</option>
+                        </select>         
+                    </div>
+                </div>
+
+                <div class="grupo-formulario grupo-casilla">
+                    <input type="checkbox" id="activo" name="activo" checked>
+                    <label for="activo">Empleado activo</label>
+                </div>
+
+                <button type="submit">Agregar a la lista</button>
+            </form>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Directorio de Empleados (<span id="contador">0</span>)</h2>
+            <div class="contenedor-tabla">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Empleados</th>
+                            <th>Puesto</th>
+                            <th>Contrato</th>
+                            <th>Salario</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpoTabla">
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="logica.js"></script>
+</body>
+</html>
