@@ -47,7 +47,6 @@ formulario.addEventListener('submit', evento => {
 
   const datosFormulario = new FormData(formulario);
 
-  // Construir el objeto con los mismos nombres de propiedad que el arreglo
   const nuevoEmpleado = {
     id: empleados.length + 1,
     nombre: datosFormulario.get('nombre').trim(),
@@ -57,7 +56,6 @@ formulario.addEventListener('submit', evento => {
     puesto: datosFormulario.get('puesto').trim(),
     departamento: datosFormulario.get('departamento'),
     tipoEmpleado: datosFormulario.get('tipoEmpleado'),
-    fechaIngreso: datosFormulario.get('fechaIngreso'),
     salario: Number(datosFormulario.get('salario')),
     moneda: datosFormulario.get('moneda'),
     saldo: 0,
